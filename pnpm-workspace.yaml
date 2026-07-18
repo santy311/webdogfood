@@ -1,3 +1,5 @@
+onlyBuiltDependencies:
+  - "@swig-wallet/expo-idp-sdk"
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
