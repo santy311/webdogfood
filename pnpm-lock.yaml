@@ -15,8 +15,8 @@ importers:
         specifier: ^1.9.1
         version: 1.9.1(@solana/web3.js@1.98.4(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@6.0.6))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(ws@8.21.0(bufferutil@4.1.0)(utf-8-validate@6.0.6))
       '@swig-wallet/expo-idp-sdk':
-        specifier: git+ssh://git@github.com/anagrambuild/swig-idp-sdk.git#santhosh/web-idp
-        version: git+https://git@github.com:anagrambuild/swig-idp-sdk.git#960a1f3caca2687f9071a52c7715070600bdb4b9(react@19.2.4)
+        specifier: git+https://github.com/anagrambuild/swig-idp-sdk.git#santhosh/web-idp
+        version: https://codeload.github.com/anagrambuild/swig-idp-sdk/tar.gz/960a1f3caca2687f9071a52c7715070600bdb4b9(react@19.2.4)
       lucide-react:
         specifier: ^1.23.0
         version: 1.23.0(react@19.2.4)
@@ -684,8 +684,8 @@ packages:
   '@swig-wallet/coder@1.9.1':
     resolution: {integrity: sha512-eEd0IduioOkmKVQIt/3yftP/bSNm7K2k9+uw1tIm3xFimHwk2zCTEoPkrH5Pkgf6ogvFOU0VdsSYCjE+6GIyeg==}
 
-  '@swig-wallet/expo-idp-sdk@git+https://git@github.com:anagrambuild/swig-idp-sdk.git#960a1f3caca2687f9071a52c7715070600bdb4b9':
-    resolution: {commit: 960a1f3caca2687f9071a52c7715070600bdb4b9, repo: git@github.com:anagrambuild/swig-idp-sdk.git, type: git}
+  '@swig-wallet/expo-idp-sdk@https://codeload.github.com/anagrambuild/swig-idp-sdk/tar.gz/960a1f3caca2687f9071a52c7715070600bdb4b9':
+    resolution: {tarball: https://codeload.github.com/anagrambuild/swig-idp-sdk/tar.gz/960a1f3caca2687f9071a52c7715070600bdb4b9}
     version: 0.1.0
     peerDependencies:
       expo-crypto: '*'
@@ -3188,7 +3188,7 @@ snapshots:
       - typescript
       - ws
 
-  '@swig-wallet/expo-idp-sdk@git+https://git@github.com:anagrambuild/swig-idp-sdk.git#960a1f3caca2687f9071a52c7715070600bdb4b9(react@19.2.4)':
+  '@swig-wallet/expo-idp-sdk@https://codeload.github.com/anagrambuild/swig-idp-sdk/tar.gz/960a1f3caca2687f9071a52c7715070600bdb4b9(react@19.2.4)':
     optionalDependencies:
       react: 19.2.4
 
